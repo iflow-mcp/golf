@@ -3,7 +3,7 @@ requires = ["setuptools>=80.8.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "golf-mcp"
+name = "iflow-mcp_golf-mcp_golf"
 version = "0.2.19"
 description = "Framework for building MCP servers"
 authors = [
@@ -65,7 +65,7 @@ exclude = ["golf.tests*"] # Example: if you have tests inside src/golf/tests
 golf = ["examples/**/*"]
 
 [tool.poetry]
-name = "golf-mcp"
+name = "iflow-mcp_golf-mcp_golf"
 version = "0.2.19"
 description = "Framework for building MCP servers with zero boilerplate"
 authors = ["Antoni Gmitruk <antoni@golf.dev>"]

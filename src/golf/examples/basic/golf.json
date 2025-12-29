@@ -1,5 +1,5 @@
 {
-  "name": "basic-server-example",
-  "description": "A GolfMCP project",
-  "transport": "http"
-} 
+    "name": "basic-server-example",
+    "description": "A GolfMCP project",
+    "transport": "stdio"
+}
